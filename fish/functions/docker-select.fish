@@ -6,5 +6,5 @@ function docker-select
 		set argv $argv[2..(count $argv)]
 	end
 
-	docker ps $options | select | xargs -r docker $argv
+	docker ps $options --format 'table {{.ID}}\\t{{.Names}}\\t{{.Image}}\\t{{.Status}}' | select | xargs -r docker $argv
 end
