@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+main() {
+  declare profile="$1"
+  shift
+
+  env $(aws configure export-credentials --format env-no-export --profile $profile) "$@"
+}
+
+main "$@"
