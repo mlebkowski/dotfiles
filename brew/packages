@@ -1,26 +1,28 @@
-gum
-pv
-jq
-jc # convert ping to json
-jnv # interactive json viewer
-fx # ?? 
-httpie
 asciinema
 awscli
-envchain
-fish
-gist
-mtr
-n
 diff-so-fancy
-percol
-wget
-yq # yaml jq
-mysql-client@8.4
-mutagen-io/mutagen/mutagen
-nano
+dive # inspect docker image layers
 docker
 docker-compose
+envchain
+fish
+fx # interactive jq 
+gist
 gpg
-lazydocker
+gum
+httpie
+jc # convert ping to json
 jless # json pager
+jnv # interactive json viewer
+jq
+lazydocker
+mtr
+mutagen-io/mutagen/mutagen
+mysql-client@8.4
+n
+nano
+percol
+pstree
+pv
+wget
+yq # yaml jq
