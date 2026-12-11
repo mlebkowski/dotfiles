@@ -6,6 +6,8 @@ Host *
 	UseKeychain yes
 
 Include config.d/*.config
+Include screen.config
+Include agent.config
 
 Host motunui.narzekasz.pl
 	controlmaster auto
@@ -27,7 +29,6 @@ Host lebkowski.name
 Host github.com
 	User git
 	IdentityFile ~/.ssh/id_rsa
-	IdentityFile ~/.ssh/github_rsa
 
 Host manuae
 	User mlebkowski
